@@ -65,3 +65,9 @@ xcodebuild test \
   -scheme BNBPruebaPractica \
   -destination 'platform=iOS Simulator,name=iPhone 17'
 ```
+
+## Screenshots
+
+| Step 1 | Step 2 |
+|---|---|
+| <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-08-10 at 13 24 27" src="https://github.com/user-attachments/assets/2adf94b5-75b3-463d-8ee0-4fad00028d65" /> | <img width="1206" height="2622" alt="Simulator Screenshot - iPhone 17 Pro - 2026-08-10 at 13 24 29" src="https://github.com/user-attachments/assets/1d1a6114-b8ca-47ef-b4da-a605c705a6b2" /> |
